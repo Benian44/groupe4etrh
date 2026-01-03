@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Groupe 4 – Économie du Travail et des Ressources Humaines (ETRH)</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #2563eb;    /* Bleu professionnel */
+            --secondary: #10b981;  /* Vert croissance */
+            --dark: #1e293b;
+            --light: #f8fafc;
+            --gray: #e2e8f0;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', sans-serif;
+            background: var(--light);
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(to bottom, rgba(37,99,235,0.9), rgba(37,99,235,0.7)), url('https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+        header h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+        header h2 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            opacity: 0.95;
+        }
+        header p {
+            max-width: 900px;
+            margin: 0 auto;
+            font-size: 1.2rem;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: var(--primary);
+        }
+        .downloads {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-align: center;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(37,99,235,0.15);
+        }
+        .card i {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: var(--dark);
+        }
+        .card p {
+            color: #64748b;
+            margin-bottom: 25px;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            background: var(--primary);
+            color: white;
+            padding: 12px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: background 0.3s ease;
+        }
+        .btn:hover {
+            background: #1d4ed8;
+        }
+        footer {
+            text-align: center;
+            padding: 40px;
+            background: var(--dark);
+            color: white;
+            font-size: 0.95rem;
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.8rem; }
+            header h2 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Groupe 4</h1>
+        <h2>Économie du Travail et des Ressources Humaines (ETRH)</h2>
+        <p>Retrouvez ici tous les livrables de notre devoir maison en Économétrie des Données de Panel :<br>
+        Stationnarisation des variables TCPIBH, TINVT, TOC et TINF sur un panel de 14 pays ouest-africains (1990–2017).</p>
+    </header>
+
+    <div class="container">
+        <h2 class="section-title">Téléchargez nos livrables</h2>
+        <div class="downloads">
+            <!-- Exemple : Log Stata (remplacez le lien par le vrai fichier) -->
+            <div class="card">
+                <i class="fas fa-file-code"></i>
+                <h3>Log Stata Complet</h3>
+                <p>Fichier .smcl contenant toutes les commandes, tests LLC/IPS, différenciation et estimations.</p>
+                <a href="groupe4etrh.smcl" download class="btn">
+                    <i class="fas fa-download"></i> Télécharger .smcl
+                </a>
+            </div>
+
+            <!-- Ajoutez d'autres cartes ici, par exemple : -->
+            <!--
+            <div class="card">
+                <i class="fas fa-file-alt"></i>
+                <h3>Do-file Stata</h3>
+                <p>Script reproductible (.do).</p>
+                <a href="groupe4.do" download class="btn">
+                    <i class="fas fa-download"></i> Télécharger .do
+                </a>
+            </div>
+
+            <div class="card">
+                <i class="fas fa-file-pdf"></i>
+                <h3>Rapport PDF</h3>
+                <p>Rapport complet du projet.</p>
+                <a href="rapport_groupe4.pdf" download class="btn">
+                    <i class="fas fa-download"></i> Télécharger PDF
+                </a>
+            </div>
+            -->
+
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Groupe 4 – Économie du Travail et des Ressources Humaines<br>
+        Travail réalisé sous la direction du Dr. Diabaté Nahousse
+    </footer>
+
+</body>
+</html>
